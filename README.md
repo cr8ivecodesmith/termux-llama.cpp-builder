@@ -16,3 +16,6 @@ bash llama-install.sh
 
 You can re-run the script to update llama.cpp
 
+## References
+
+- https://github.com/Jie-Qiao/Android-Termux-LLM-Tutorial
